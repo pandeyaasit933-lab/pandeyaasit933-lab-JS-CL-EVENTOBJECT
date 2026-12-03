@@ -23,6 +23,9 @@ let content = document.getElementById("content");
  */
 function updateContentWithEventObjectTarget(eventObject){
     // code here
+    function updateContentWithEventObjectTarget(eventObject){
+        content.innerText = eventObject.target;
+    }
 }
 
 
